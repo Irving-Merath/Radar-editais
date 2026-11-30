@@ -1,6 +1,289 @@
 {
- "atualizado_em": "2026-11-23",
+ "atualizado_em": "2026-11-30",
  "editais": [
+  {
+   "id": "eab85228cf34",
+   "titulo": "Oportunidades e editais abertos » Capta",
+   "orgao": "capta.org.br",
+   "link": "https://capta.org.br/fontes-de-financiamento/oportunidades/",
+   "resumo": "*As informações aqui divulgadas são referências colhidas de diferentes fontes. Para garantir a precisão das informações deve-se acessar o website e o edital dos respectivos proponentes. O ISPN não se",
+   "adicionado_em": "2026-11-30",
+   "fonte": "web:capta.org.br",
+   "anuncio": "https://capta.org.br/fontes-de-financiamento/oportunidades/",
+   "tipo": "fomento",
+   "segmentos": [
+    "educacao",
+    "cultura",
+    "saude",
+    "agro",
+    "energia",
+    "clima",
+    "financas",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup",
+    "osc",
+    "parceria"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "BA",
+    "PE"
+   ],
+   "prazo": "2026-12-02",
+   "valor": "R$ 17,76 milhões"
+  },
+  {
+   "id": "5f69bc2f0e78",
+   "titulo": "Editais de fomento para empresas abertos: subvenção, crédito de ...",
+   "orgao": "facepe.br",
+   "link": "https://www.facepe.br/wp-content/uploads/2025/12/2.12_Edital_CENTELHA-PE-3_FACEPE_Prorrogacao-Fase1__assinado-1.pdf",
+   "resumo": "20 editais de fomento abertos para startups e pequenas empresas: subvenção econômica, crédito de inovação, desafios e aceleração, de Finep, FAPs e programas públicos, com prazo, valor e elegibilidade, e a conferência pelo CNPJ.",
+   "adicionado_em": "2026-11-30",
+   "fonte": "web:editaisdobrasil.com",
+   "anuncio": "https://editaisdobrasil.com/editais-de-fomento",
+   "tipo": "aceleracao",
+   "segmentos": [
+    "ia",
+    "iot",
+    "cultura",
+    "agro",
+    "clima",
+    "cidades",
+    "financas",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup",
+    "osc",
+    "parceria"
+   ],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": "2026-11-30",
+   "valor": "R$ 1 mil"
+  },
+  {
+   "id": "a86f2369f05e",
+   "titulo": "Chamadas Públicas - finep.gov.br",
+   "orgao": "finep.gov.br",
+   "link": "https://www.finep.gov.br/oportunidades",
+   "resumo": "Agência pública que financia a inovação, desde a pesquisa básica até a preparação do produto para o mercado.",
+   "adicionado_em": "2026-11-30",
+   "fonte": "web:finep.gov.br",
+   "anuncio": "https://www.finep.gov.br/chamadas-publicas/chamadaspublicas?situacao=aberta%20",
+   "tipo": "fomento",
+   "segmentos": [],
+   "proponentes": [],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": null,
+   "valor": ""
+  },
+  {
+   "id": "be71a9825cd2",
+   "titulo": "Chamada Pública para seleção de propostas de atração, implantação ou ...",
+   "orgao": "bndes.gov.br",
+   "link": "https://www.bndes.gov.br/wps/wcm/connect/site/aa96f108-3de6-4bac-9744-987e34f35399/Chamada+Centros+de+P%26D+08.07.2025.pdf?MOD=AJPERES&CVID=pvGVmYe",
+   "resumo": "Chamada Pública para seleção de propostas de atração, implantação ou expansão de centros de pesquisa, desenvolvimento tecnológico e inovação",
+   "adicionado_em": "2026-11-30",
+   "fonte": "web:bndes.gov.br",
+   "anuncio": "https://www.bndes.gov.br/wps/portal/site/home/onde-atuamos/inovacao/chamada-publica-para-selecao-de-propostas-centros-de-pesquisa-desenvolvimento-tecnologico-e-inovacao",
+   "tipo": "fomento",
+   "segmentos": [
+    "financas"
+   ],
+   "proponentes": [
+    "startup",
+    "parceria"
+   ],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": null,
+   "valor": "R$ 10 milhões"
+  },
+  {
+   "id": "f21ec80c45f2",
+   "titulo": "Edital FAPERJ Nº15/2026: Programa Prioridade Indústria RJ 4.0",
+   "orgao": "faperj.br",
+   "link": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%BA15_2026_%E2%80%93_Programa_Prioridade_Ind%C3%BAstria_RJ_4.0.pdf",
+   "resumo": "Edital da FAPERJ que apoia, no Rio de Janeiro, projetos de transformação digital e adoção de tecnologias da Indústria 4.0 por startups (em parceria com…",
+   "adicionado_em": "2026-11-30",
+   "fonte": "web:captadoria.com.br",
+   "anuncio": "https://www.captadoria.com.br/editais/edital-faperj-n-15-2026-programa-prioridade-industria-rj-4-0",
+   "tipo": "aceleracao",
+   "segmentos": [
+    "bigdata",
+    "ia",
+    "iot",
+    "residuos",
+    "agro",
+    "clima",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "mei",
+    "startup",
+    "osc",
+    "parceria"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "RJ"
+   ],
+   "prazo": "2026-10-16",
+   "valor": "R$ 200 mil"
+  },
+  {
+   "id": "7f9a4bb8d429",
+   "titulo": "PDF Edital De Chamamento Público",
+   "orgao": "faperj.br",
+   "link": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%BA_04_2025_%E2%80%93_Programa_HUB_RJ_STARTUP_2025_Apoio_%C3%A0_Difus%C3%A3o_de_Ambiente_de_Inova%C3%A7%C3%A3o_em_Tecnologia_Digital_no_Estado_do_Rio_de_Janeiro.pdf",
+   "resumo": "Comprometidos com a promoção de ideias inovadoras que contribuam para o desenvolvimento social e econômico do estado do Rio de Janeiro , seguimos os princípios estabelecidos no artigo 2o do Sistema Estadual de Ciência, Tecnologia e Inovação do Estado do Rio de Janeiro (Lei No 980",
+   "adicionado_em": "2026-11-30",
+   "fonte": "web:faperj.br",
+   "anuncio": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_N%C2%BA_04_2025_%E2%80%93_Programa_HUB_RJ_STARTUP_2025_Apoio_%C3%A0_Difus%C3%A3o_de_Ambiente_de_Inova%C3%A7%C3%A3o_em_Tecnologia_Digital_no_Estado_do_Rio_de_Janeiro.pdf",
+   "tipo": "fomento",
+   "segmentos": [
+    "iot",
+    "educacao",
+    "cultura",
+    "saude",
+    "logistica",
+    "energia",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "RJ"
+   ],
+   "prazo": null,
+   "valor": "R$30.000,00"
+  },
+  {
+   "id": "cbb3a13241a6",
+   "titulo": "Edital Inovação Rio | Firjan",
+   "orgao": "firjan.com.br",
+   "link": "https://www.firjan.com.br/eventos/edital-inovacao-rio-firjan.htm",
+   "resumo": "Recentemente a Faperj e AgeRio abriram um edital para selecionar projetos de PD&I de médias e pequenas empresas e startups e a Firjan está se colocando como um apoio para essas empresas, tanto através dos nossos institutos quanto através de apoio na construção do projeto.",
+   "adicionado_em": "2026-11-30",
+   "fonte": "web:firjan.com.br",
+   "anuncio": "https://www.firjan.com.br/eventos/edital-inovacao-rio-firjan.htm",
+   "tipo": "fomento",
+   "segmentos": [],
+   "proponentes": [
+    "startup",
+    "parceria"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "RJ"
+   ],
+   "prazo": null,
+   "valor": ""
+  },
+  {
+   "id": "1848fd9638be",
+   "titulo": "SENAI - Edital de Inovação",
+   "orgao": "sp.senai.br",
+   "link": "https://www.sp.senai.br/para-a-sua-empresa/edital-de-inovacao",
+   "resumo": "Inovar é fundamental para a competitividade da indústria brasileira. O Edital SENAI SESI de Inovação é uma iniciativa que valoriza essa prática promovendo o desenvolvimento de novos produtos, processos e serviços inovadores.",
+   "adicionado_em": "2026-11-30",
+   "fonte": "web:sp.senai.br",
+   "anuncio": "https://www.sp.senai.br/para-a-sua-empresa/edital-de-inovacao",
+   "tipo": "fomento",
+   "segmentos": [],
+   "proponentes": [
+    "cpf",
+    "startup"
+   ],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": null,
+   "valor": ""
+  },
+  {
+   "id": "3dae5b7884ef",
+   "titulo": "Capacity Building in Higher Education: Cross-Regional (ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL)",
+   "orgao": "União Europeia",
+   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+   "anuncio": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+   "resumo": "",
+   "adicionado_em": "2026-11-30",
+   "fonte": "api:ue",
+   "tipo": "fomento",
+   "segmentos": [],
+   "proponentes": [],
+   "abrangencia": "internacional",
+   "ufs": [],
+   "prazo": "2027-02-09",
+   "valor": ""
+  },
+  {
+   "id": "a9843bac8cd1",
+   "titulo": "Capacity Building in Higher Education: Latin America (ERASMUS-EDU-2027-CBHE-REGION-10)",
+   "orgao": "União Europeia",
+   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-10",
+   "anuncio": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-10",
+   "resumo": "",
+   "adicionado_em": "2026-11-30",
+   "fonte": "api:ue",
+   "tipo": "fomento",
+   "segmentos": [],
+   "proponentes": [],
+   "abrangencia": "internacional",
+   "ufs": [],
+   "prazo": "2027-02-09",
+   "valor": ""
+  },
+  {
+   "id": "246fca326e48",
+   "titulo": "Capacity Building in Higher Education: Caribbean (ERASMUS-EDU-2027-CBHE-REGION-11)",
+   "orgao": "União Europeia",
+   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-11",
+   "anuncio": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-11",
+   "resumo": "",
+   "adicionado_em": "2026-11-30",
+   "fonte": "api:ue",
+   "tipo": "fomento",
+   "segmentos": [],
+   "proponentes": [],
+   "abrangencia": "internacional",
+   "ufs": [],
+   "prazo": "2027-02-09",
+   "valor": ""
+  },
+  {
+   "id": "02c1b3be11a6",
+   "titulo": "Edital nº 40/2026 – Municipio De Chopinzinho",
+   "orgao": "Municipio De Chopinzinho",
+   "link": "https://pncp.gov.br/pncp-api/v1/orgaos/76995414000160/compras/2026/243/arquivos/1",
+   "anuncio": "https://pncp.gov.br/app/editais/76995414000160/2026/243",
+   "resumo": "Registro de Preços, por um período de 1 ano, podendo ser prorrogado por igual período, para futura e eventual aquisição e instalação de postes metálicos e demais estruturas de sustentação destinadas à implantação dos equipamentos que integram a solução de videomonitoramento do Mu",
+   "adicionado_em": "2026-11-30",
+   "fonte": "api:pncp",
+   "tipo": "cpsi",
+   "segmentos": [
+    "logistica"
+   ],
+   "proponentes": [
+    "startup"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "PR"
+   ],
+   "prazo": "2026-12-11",
+   "valor": ""
+  },
   {
    "id": "23cc635f9816",
    "titulo": "Governo da Paraíba lança edital para levar 22 startups paraibanas ao Web Summit Qatar 2027",
@@ -187,7 +470,7 @@
    "adicionado_em": "2026-11-23",
    "fonte": "web:bndes.gov.br",
    "anuncio": "https://www.bndes.gov.br/wps/vanityurl/chamadadeinovacao",
-   "tipo": "cpsi",
+   "tipo": "poc",
    "segmentos": [
     "ia",
     "saude",
@@ -356,7 +639,7 @@
    "adicionado_em": "2026-11-23",
    "fonte": "web:bndes.gov.br",
    "anuncio": "https://www.bndes.gov.br/wps/portal/site/home/transparencia/licitacoes-contratos/licitacoes/chamadas-publicas-inovacao2",
-   "tipo": "cpsi",
+   "tipo": "poc",
    "segmentos": [
     "ia",
     "saude",
@@ -434,35 +717,6 @@
    "ufs": [],
    "prazo": null,
    "valor": "R$ 10 milhões"
-  },
-  {
-   "id": "0d7ae71755cd",
-   "titulo": "Edital BNDES 2026: chamadas abertas para startups · Capitaai",
-   "orgao": "fappr.pr.gov.br",
-   "link": "https://www.fappr.pr.gov.br/sites/fundacao-araucaria/arquivos_restritos/files/documento/2026-10/cp_20-2026_top_manager_ii.pdf",
-   "resumo": "Domine o edital bndes 2026 e garanta financiamento para sua inovação. Veja o passo a passo para enviar sua proposta e vencer a concorrência hoje.",
-   "adicionado_em": "2026-11-23",
-   "fonte": "web:capitaai.com.br",
-   "anuncio": "https://capitaai.com.br/blog/edital-bndes-2026-chamadas-abertas-para-startups-icts-e-oscs",
-   "tipo": "aceleracao",
-   "segmentos": [
-    "cultura",
-    "saude",
-    "logistica",
-    "agro"
-   ],
-   "proponentes": [
-    "cpf",
-    "startup",
-    "parceria"
-   ],
-   "abrangencia": "regional",
-   "ufs": [
-    "PR",
-    "RJ"
-   ],
-   "prazo": "2026-08-31",
-   "valor": "R$ 180.000.000"
   },
   {
    "id": "6a334567af79",
@@ -1279,25 +1533,6 @@
    "adicionado_em": "2026-11-16",
    "fonte": "html:FAPES",
    "anuncio": "https://fapes.es.gov.br/media/Editais/Ocean%202%20%E2%80%93%20Towards%20the%20Ocean%20We%20Want_%20Biodiversity%20and%20Ecosystem%20Sustainability%20for%20Nature%20and%20Human%20Well-being%20-%20Belmont%20Forum.pdf?v=1771967322000",
-   "tipo": "fomento",
-   "segmentos": [],
-   "proponentes": [],
-   "abrangencia": "regional",
-   "ufs": [
-    "ES"
-   ],
-   "prazo": null,
-   "valor": ""
-  },
-  {
-   "id": "0a075dbef95a",
-   "titulo": "CHAMADA CONFAP & CDTI 2025-2026 - BRASIL E ESPANHA",
-   "orgao": "FAPES",
-   "link": "https://fapes.es.gov.br/media/Editais/Chamada%20CONFAP%20-%20CDTI%20_2025_2026_MINUTA-1-1.pdf?v=1764248756000",
-   "resumo": "",
-   "adicionado_em": "2026-11-16",
-   "fonte": "html:FAPES",
-   "anuncio": "https://fapes.es.gov.br/media/Editais/Chamada%20CONFAP%20-%20CDTI%20_2025_2026_MINUTA-1-1.pdf?v=1764248756000",
    "tipo": "fomento",
    "segmentos": [],
    "proponentes": [],
