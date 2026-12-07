@@ -1,6 +1,272 @@
 {
- "atualizado_em": "2026-11-30",
+ "atualizado_em": "2026-12-07",
  "editais": [
+  {
+   "id": "ea51aad38b68",
+   "titulo": "Edital nº 37/2026 – Programa Bolsa de Pós-Doutorado Sênior (PDS)",
+   "orgao": "FAPERJ",
+   "link": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_37_2026_–_Bolsa_de_Pós-Doutorado_Sênior_(PDS).pdf",
+   "resumo": "Fundação de Amparo à Pesquisa do Estado do Rio de Janeiro - FAPERJ",
+   "adicionado_em": "2026-12-07",
+   "fonte": "html:FAPERJ",
+   "anuncio": "https://www.faperj.br/?id=1167.7.4",
+   "tipo": "premio",
+   "segmentos": [
+    "educacao",
+    "financas"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "RJ"
+   ],
+   "prazo": "2027-01-14",
+   "valor": ""
+  },
+  {
+   "id": "fe8af6eb6ebc",
+   "titulo": "Edital FAPERJ Nº 35/2026 – Programa de Atração de Grupos de Pesquisa do Cone Sul",
+   "orgao": "FAPERJ",
+   "link": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul_edital_retificado_em_04_12_2026.pdf",
+   "resumo": "Fundação de Amparo à Pesquisa do Estado do Rio de Janeiro - FAPERJ",
+   "adicionado_em": "2026-12-07",
+   "fonte": "html:FAPERJ",
+   "anuncio": "https://www.faperj.br/?id=1141.7.9",
+   "tipo": "fomento",
+   "segmentos": [
+    "educacao",
+    "saude",
+    "logistica",
+    "clima",
+    "cidades"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup",
+    "parceria"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "RJ"
+   ],
+   "prazo": "2026-12-21",
+   "valor": "R$ 3.435.000,00"
+  },
+  {
+   "id": "fb1be023ae1c",
+   "titulo": "Concessões nesse programa (Biblioteca Virtual FAPESP)",
+   "orgao": "FAPESP PIPE",
+   "link": "https://bv.fapesp.br/pt/111/equipamentos-multiusuarios-emu/",
+   "resumo": "Informações referenciais de bolsas e auxílios financiados para o Programa Equipamentos Multiusuários (EMU) para aquisição de equipamentos de pesquisa.",
+   "adicionado_em": "2026-12-07",
+   "fonte": "html:FAPESP PIPE",
+   "anuncio": "https://bv.fapesp.br/pt/111/equipamentos-multiusuarios-emu/",
+   "tipo": "fomento",
+   "segmentos": [
+    "iot",
+    "cultura",
+    "saude",
+    "clima",
+    "social"
+   ],
+   "proponentes": [
+    "cpf"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "SP"
+   ],
+   "prazo": null,
+   "valor": ""
+  },
+  {
+   "id": "c0e14acab73f",
+   "titulo": "Chamada CNPq/MIR Nº 23/2026  - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras",
+   "orgao": "CNPq",
+   "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
+   "resumo": "O CNPq torna pública a Chamada  CNPq/MIR Nº 23/2026  - Programa Lélia Gonzalez de fomento a pesquisas sobre desigualdades étnico-raciais na ciência, na educação e na sociedade brasileiras, que tem por objeto fomentar a produção científica a respeito dos processos de formação e re",
+   "adicionado_em": "2026-12-07",
+   "fonte": "html:CNPq",
+   "anuncio": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
+   "tipo": "fomento",
+   "segmentos": [
+    "educacao"
+   ],
+   "proponentes": [],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": "2027-03-01",
+   "valor": ""
+  },
+  {
+   "id": "b5efe63ea2aa",
+   "titulo": "Chamada Pública CNPq/Embrapii nº 39/2026 - Programa de Mestrado e Doutorado para Inovação (MAI/DAI) CNPq/Embrapii",
+   "orgao": "CNPq",
+   "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+   "resumo": "A Chamada objetiva fortalecer a formação de recursos humanos qualificados e fomentar a pesquisa aplicada, o desenvolvimento tecnológico e a inovação em parceria com o setor empresarial.",
+   "adicionado_em": "2026-12-07",
+   "fonte": "html:CNPq",
+   "anuncio": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+   "tipo": "fomento",
+   "segmentos": [],
+   "proponentes": [
+    "cpf",
+    "startup",
+    "parceria"
+   ],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": "2027-02-12",
+   "valor": ""
+  },
+  {
+   "id": "022c52817fe9",
+   "titulo": "CHAMADA CNPq  N° 38/2026 - CIÊNCIA, TECNOLOGIA E INOVAÇÃO PARA ENFRENTAMENTO AO FEMINICÍDIO E ÀS VIOLÊNCIAS DE GÊNERO CONTRA AS MULHERES NO BRASIL",
+   "orgao": "CNPq",
+   "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
+   "resumo": "O Conselho Nacional de Desenvolvimento Cienơfico e Tecnológico (CNPq) torna pública a presente Chamada, que tem o objetivo de apoiar projetos de pesquisa que visem contribuir para o desenvolvimento cienơfico e tecnológico e para a inovação no País nas temáticas relacionadas à pro",
+   "adicionado_em": "2026-12-07",
+   "fonte": "html:CNPq",
+   "anuncio": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
+   "tipo": "fomento",
+   "segmentos": [
+    "social"
+   ],
+   "proponentes": [],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": "2027-03-02",
+   "valor": ""
+  },
+  {
+   "id": "1691e0a3b8da",
+   "titulo": "Chamada CNPq/MCTI/FNDCT - CT-HIDRO Nº 27/2026 – Vulnerabilidades em Eventos Climáticos Extremos",
+   "orgao": "CNPq",
+   "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
+   "resumo": "O CNPq torna pública a Chamada CNPq nº 27/2026, que tem por objeto apoiar projetos de Pesquisa, Desenvolvimento e Inovação (PD&I) voltados à identificação, caracterização e dimensionamento de vulnerabilidades locais que ampliam os riscos associados a eventos extremos de tempo e c",
+   "adicionado_em": "2026-12-07",
+   "fonte": "html:CNPq",
+   "anuncio": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
+   "tipo": "fomento",
+   "segmentos": [
+    "clima",
+    "social"
+   ],
+   "proponentes": [],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": "2027-02-01",
+   "valor": ""
+  },
+  {
+   "id": "62cc0dbb27ed",
+   "titulo": "Edital da Embrapii e Petrobras vai investir em projetos de alto impacto em economia circular",
+   "orgao": "storage.googleapis.com",
+   "link": "https://storage.googleapis.com/uploads-site-embrapii/2026/11/192c4cba-chamada-projetos-de-alto-impacto-em-economia-circular.pdf",
+   "resumo": "Objetivo é investir em soluções desenvolvidas por empresas e startups que solucionem desafios do setor de petróleo e gás",
+   "adicionado_em": "2026-12-07",
+   "fonte": "noticia:gov.br",
+   "anuncio": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/edital-da-embrapii-e-petrobras-vai-investir-em-projetos-de-alto-impacto-em-economia-circular",
+   "tipo": "poc",
+   "segmentos": [
+    "residuos",
+    "logistica",
+    "energia",
+    "clima",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup",
+    "osc",
+    "parceria"
+   ],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": null,
+   "valor": "R$ 12 milhões"
+  },
+  {
+   "id": "2e7e8019cf68",
+   "titulo": "Prêmio Melhores dos Negócios Internacionais prorroga inscrições até 30 de setembro",
+   "orgao": "lps.exame.com",
+   "link": "https://lps.exame.com/premio-melhores-negocios-internacionais-2026?utm_source=conteudo&utm_medium=article&utm_campaign=apex_eventos_lead_n/a&utm_content=bbp_premio-melhores-dos-negocios-internacionais-prorroga-inscricoes-ate-29-de-setembro&utm_term=n/a_n/a",
+   "resumo": "Celebrando o impacto das empresas brasileiras no mercado global",
+   "adicionado_em": "2026-12-07",
+   "fonte": "noticia:exame.com",
+   "anuncio": "https://exame.com/negocios/premio-melhores-dos-negocios-internacionais-prorroga-inscricoes-ate-29-de-setembro/",
+   "tipo": "premio",
+   "segmentos": [
+    "ia",
+    "cultura",
+    "agro",
+    "clima",
+    "financas",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup",
+    "osc",
+    "parceria"
+   ],
+   "abrangencia": "internacional",
+   "ufs": [],
+   "prazo": "2026-09-30",
+   "valor": "R$37,00"
+  },
+  {
+   "id": "3cf4caf022f5",
+   "titulo": "Chamadas abertas da Finep contemplam inovação em energia, indústria e ...",
+   "orgao": "crea-rj.org.br",
+   "link": "https://www.crea-rj.org.br/chamadas-abertas-da-finep-contemplam-inovacao-em-energia-industria-e-tecnologia/",
+   "resumo": "Publicação destaca a recuperação da Baía de Guanabara, apresenta grandes projetos de infraestrutura, entrevista personalidades da engenharia e traz experiências",
+   "adicionado_em": "2026-12-07",
+   "fonte": "web:crea-rj.org.br",
+   "anuncio": "https://www.crea-rj.org.br/chamadas-abertas-da-finep-contemplam-inovacao-em-energia-industria-e-tecnologia/",
+   "tipo": "fomento",
+   "segmentos": [
+    "energia",
+    "cidades"
+   ],
+   "proponentes": [],
+   "abrangencia": "regional",
+   "ufs": [
+    "RJ"
+   ],
+   "prazo": null,
+   "valor": ""
+  },
+  {
+   "id": "8b9bd15eb764",
+   "titulo": "Chamada Pública de Unidades Embrapii nº 01/2026 - Embrapii",
+   "orgao": "embrapii.org.br",
+   "link": "https://embrapii.org.br/chamadas-publicas/chamada-publica-de-unidades-embrapii-no-01-2026/",
+   "resumo": "A EMBRAPII (Empresa Brasileira de Pesquisa e Inovação Industrial), é uma empresa constituída com o foco em apoiar instituições de pesquisa tecnológica fomentando a inovação na indústria brasileira.",
+   "adicionado_em": "2026-12-07",
+   "fonte": "web:embrapii.org.br",
+   "anuncio": "https://embrapii.org.br/chamadas-publicas/chamada-publica-de-unidades-embrapii-no-01-2026/",
+   "tipo": "fomento",
+   "segmentos": [
+    "educacao",
+    "residuos",
+    "saude"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup",
+    "parceria"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "SP"
+   ],
+   "prazo": "2027-01-22",
+   "valor": ""
+  },
   {
    "id": "eab85228cf34",
    "titulo": "Oportunidades e editais abertos » Capta",
@@ -1884,28 +2150,6 @@
    "abrangencia": "internacional",
    "ufs": [],
    "prazo": "2026-10-08",
-   "valor": ""
-  },
-  {
-   "id": "f887042ad02a",
-   "titulo": "DAAD - Programa de Auxílio para Doutorandos com Bolsa Nacional 2026",
-   "orgao": "Confap",
-   "link": "https://confap.org.br/pt/editais/113/daad-programa-de-auxilio-para-doutorandos-com-bolsa-nacional-2026",
-   "resumo": "Fomento à Ciência, Tecnologia & Inovação",
-   "adicionado_em": "2026-11-16",
-   "fonte": "html:Confap",
-   "anuncio": "https://confap.org.br/pt/editais/113/daad-programa-de-auxilio-para-doutorandos-com-bolsa-nacional-2026",
-   "tipo": "fomento",
-   "segmentos": [
-    "saude"
-   ],
-   "proponentes": [
-    "cpf",
-    "parceria"
-   ],
-   "abrangencia": "internacional",
-   "ufs": [],
-   "prazo": "2026-09-03",
    "valor": ""
   },
   {
