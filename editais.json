@@ -1,6 +1,202 @@
 {
- "atualizado_em": "2026-12-07",
+ "atualizado_em": "2026-12-15",
  "editais": [
+  {
+   "id": "7472d3bd6771",
+   "titulo": "'Divulgação Científica e Popularização da Ciência': 95 propostas são aprovadas",
+   "orgao": "FAPERJ",
+   "link": "https://www.faperj.br/?id=233.8.1",
+   "resumo": "Fundação de Amparo à Pesquisa do Estado do Rio de Janeiro",
+   "adicionado_em": "2026-12-15",
+   "fonte": "html:FAPERJ",
+   "anuncio": "https://www.faperj.br/?id=233.8.1",
+   "tipo": "aceleracao",
+   "segmentos": [
+    "energia",
+    "clima",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "RJ"
+   ],
+   "prazo": null,
+   "valor": ""
+  },
+  {
+   "id": "07191f9aed02",
+   "titulo": "Chamada CNPq/MIR Nº 22/2026 - Ciência e Tecnologia para Fortalecimento do Sistema Nacional de Promoção da Igualdade Racial",
+   "orgao": "CNPq",
+   "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/chamada-publica-cnpq-N-22-2026",
+   "resumo": "O CNPq torna pública a Chamada  CNPq/MIR Nº 22/2026 - Ciência e Tecnologia para Fortalecimento do Sistema Nacional de Promoção da Igualdade Racial, que tem por objeto apoiar projetos que visem contribuir significativamente para o desenvolvimento científico e tecnológico do País p",
+   "adicionado_em": "2026-12-15",
+   "fonte": "html:CNPq",
+   "anuncio": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/chamada-publica-cnpq-N-22-2026",
+   "tipo": "fomento",
+   "segmentos": [],
+   "proponentes": [],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": "2027-02-15",
+   "valor": ""
+  },
+  {
+   "id": "8d2c40a6ff3b",
+   "titulo": "Proposta da UFMS conquista quase R$ 7 milhões em chamada nacional da Finep",
+   "orgao": "ufms.br",
+   "link": "https://www.ufms.br/projeto-da-ufms-conquista-quase-r-7-milhoes-em-chamada-nacional-da-finep/",
+   "resumo": "Iniciativa integra inteligência artificial, análises laboratoriais e tecnologias de mapeamento territorial para valorizar produtos de origem animal da agricultura familiar,",
+   "adicionado_em": "2026-12-15",
+   "fonte": "noticia:enfoquems.com.br",
+   "anuncio": "https://www.enfoquems.com.br/proposta-da-ufms-conquista-quase-r-7-milhoes-em-chamada-nacional-da-finep/",
+   "tipo": "poc",
+   "segmentos": [
+    "ia",
+    "iot",
+    "educacao",
+    "cultura",
+    "saude",
+    "agro",
+    "clima",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "osc"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "MS"
+   ],
+   "prazo": null,
+   "valor": "R$ 7 milhões"
+  },
+  {
+   "id": "552069a3512f",
+   "titulo": "Editais de inovação 2026: onde buscar recursos e como se preparar",
+   "orgao": "gov.br",
+   "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-06-2026/Chamada_Universal_06_2026_corrigida_24julho2026.pdf",
+   "resumo": "Saiba onde buscar recursos públicos e como se preparar para os editais de inovação de 2026: Finep (R$ 3,3 bilhões), CNPq e dicas práticas para submeter...",
+   "adicionado_em": "2026-12-15",
+   "fonte": "web:acceta.com.br",
+   "anuncio": "https://acceta.com.br/editais-de-inovacao/",
+   "tipo": "fomento",
+   "segmentos": [
+    "ia",
+    "saude",
+    "agro",
+    "financas"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup",
+    "parceria"
+   ],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": "2026-12-04",
+   "valor": "R$ 3,3 bilhões"
+  },
+  {
+   "id": "f9758b531c38",
+   "titulo": "FIP Conexões Startups - 2026 - Finep",
+   "orgao": "finep.gov.br",
+   "link": "https://www.finep.gov.br/l/986129",
+   "resumo": "description",
+   "adicionado_em": "2026-12-15",
+   "fonte": "web:finep.gov.br",
+   "anuncio": "https://www.finep.gov.br/l/986129",
+   "tipo": "aceleracao",
+   "segmentos": [],
+   "proponentes": [
+    "startup",
+    "parceria"
+   ],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": null,
+   "valor": "R$ 160"
+  },
+  {
+   "id": "49620e37abc7",
+   "titulo": "Editais - Hub de Inovação - Banco do Nordeste",
+   "orgao": "bnb.gov.br",
+   "link": "https://www.bnb.gov.br/hub-de-inovacao/editais",
+   "resumo": "Consulte informações sobre editais e chamadas públicas do Hub de Inovação do Banco do Nordeste.",
+   "adicionado_em": "2026-12-15",
+   "fonte": "web:bnb.gov.br",
+   "anuncio": "https://www.bnb.gov.br/hub-de-inovacao/editais",
+   "tipo": "fomento",
+   "segmentos": [],
+   "proponentes": [],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": null,
+   "valor": ""
+  },
+  {
+   "id": "c1d911cce84f",
+   "titulo": "MEC anuncia chamada pública para credenciar novas Unidades Embrapii nos ...",
+   "orgao": "embrapii.org.br",
+   "link": "https://embrapii.org.br/transparencia/",
+   "resumo": "A EMBRAPII (Empresa Brasileira de Pesquisa e Inovação Industrial), é uma empresa constituída com o foco em apoiar instituições de pesquisa tecnológica fomentando a inovação na indústria brasileira.",
+   "adicionado_em": "2026-12-15",
+   "fonte": "web:gov.br",
+   "anuncio": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-anuncia-chamada-publica-para-credenciar-novas-unidades-embrapii-nos-institutos-federais",
+   "tipo": "fomento",
+   "segmentos": [
+    "ia",
+    "residuos",
+    "saude",
+    "energia",
+    "clima",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "SP"
+   ],
+   "prazo": null,
+   "valor": ""
+  },
+  {
+   "id": "8dc06508870f",
+   "titulo": "Embrapii e Petrobras lançam edital de R$ 14,4 milhões para projetos de ...",
+   "orgao": "embrapii.org.br",
+   "link": "https://embrapii.org.br/chamadas-publicas/chamada-publica-n02-2026-para-projetos-de-alto-impacto-em-economia-circular/",
+   "resumo": "A EMBRAPII (Empresa Brasileira de Pesquisa e Inovação Industrial), é uma empresa constituída com o foco em apoiar instituições de pesquisa tecnológica fomentando a inovação na indústria brasileira.",
+   "adicionado_em": "2026-12-15",
+   "fonte": "web:portaldoesg.com.br",
+   "anuncio": "https://portaldoesg.com.br/embrapii-e-petrobras-lancam-edital-de-144-milhoes-para-projetos-de-economia-circular/",
+   "tipo": "poc",
+   "segmentos": [
+    "ia",
+    "residuos",
+    "saude",
+    "energia",
+    "clima",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup",
+    "parceria"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "SP"
+   ],
+   "prazo": null,
+   "valor": "R$ 14,4 milhões"
+  },
   {
    "id": "ea51aad38b68",
    "titulo": "Edital nº 37/2026 – Programa Bolsa de Pós-Doutorado Sênior (PDS)",
