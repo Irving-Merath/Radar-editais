@@ -1,6 +1,408 @@
 {
- "atualizado_em": "2026-12-21",
+ "atualizado_em": "2026-12-28",
  "editais": [
+  {
+   "id": "239796b5228d",
+   "titulo": "Edital FAPERJ nº 42/2026 – Programa de Mobilidade Internacional FAPERJ/França – 2026 (6ª edição).",
+   "orgao": "FAPERJ",
+   "link": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_42_2026_–_Programa_de_Mobilidade_Internacional_FAPERJ-FRANÇA_(6ª_edição).pdf",
+   "resumo": "Fundação de Amparo à Pesquisa do Estado do Rio de Janeiro - FAPERJ",
+   "adicionado_em": "2026-12-28",
+   "fonte": "html:FAPERJ",
+   "anuncio": "https://www.faperj.br/?id=1178.7.6",
+   "tipo": "fomento",
+   "segmentos": [
+    "educacao",
+    "saude",
+    "logistica",
+    "clima",
+    "financas",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup",
+    "parceria"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "RJ"
+   ],
+   "prazo": "2027-02-17",
+   "valor": ""
+  },
+  {
+   "id": "89288819998b",
+   "titulo": "Tradução em francês do Edital FAPERJ nº 42/2026, elaborada pelo Consulado da França.",
+   "orgao": "FAPERJ",
+   "link": "https://www.faperj.br/rp/downloads/AVIS_FAPERJ_Nº_42_2026_–_Programme_de_Mobilité_Internationale_FAPERJ__FRANCE_–_2026_(6ᵉ_édition).pdf",
+   "resumo": "Fundação de Amparo à Pesquisa do Estado do Rio de Janeiro - FAPERJ",
+   "adicionado_em": "2026-12-28",
+   "fonte": "html:FAPERJ",
+   "anuncio": "https://www.faperj.br/?id=1178.7.6",
+   "tipo": "fomento",
+   "segmentos": [
+    "educacao",
+    "saude",
+    "logistica",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "parceria"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "RJ"
+   ],
+   "prazo": "2027-02-17",
+   "valor": ""
+  },
+  {
+   "id": "8edb727e9afd",
+   "titulo": "Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário",
+   "orgao": "CNPq",
+   "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+   "resumo": "O CNPq torna pública a Chamada CNPq nº 35/2026 - Desinformação Digital, Regulação e Responsabilização Social de Plataformas Digitais e Mercado Publicitário , que tem por objeto apoiar projetos de pesquisa que visem contribuir significativamente para o desenvolvimento científico e",
+   "adicionado_em": "2026-12-28",
+   "fonte": "html:CNPq",
+   "anuncio": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/chamada-publica-cnpq-N-35-2026",
+   "tipo": "fomento",
+   "segmentos": [],
+   "proponentes": [],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": "2027-03-31",
+   "valor": ""
+  },
+  {
+   "id": "4f608649b76f",
+   "titulo": "Chamada Pública MCTI/CNPq/ICISTE N° 40/2026",
+   "orgao": "CNPq",
+   "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/chamada-publica-cnpq-N-40-2026",
+   "resumo": "Apoiar até 3 (três) projetos conjuntos de pesquisa entre grupos brasileiros e russos, que visem contribuir para o desenvolvimento científico, tecnológico e a inovação dos dois países, nas seguintes áreas prioritárias: a) Fotônica; b) Tecnologias Quânticas; c) Pesquisa Climática e",
+   "adicionado_em": "2026-12-28",
+   "fonte": "html:CNPq",
+   "anuncio": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/chamada-publica-cnpq-N-40-2026",
+   "tipo": "fomento",
+   "segmentos": [
+    "clima",
+    "social"
+   ],
+   "proponentes": [],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": "2027-02-15",
+   "valor": ""
+  },
+  {
+   "id": "e60520f11908",
+   "titulo": "Edital de R$ 120 milhões paga tecnologia de empresas com cooperativas da agricultura familiar: propostas até 30 de abril de 2027",
+   "orgao": "finep.gov.br",
+   "link": "https://www.finep.gov.br/e/chamada-publica/222684/1060720",
+   "resumo": "description",
+   "adicionado_em": "2026-12-28",
+   "fonte": "noticia:imprensa24h.com.br",
+   "anuncio": "https://imprensa24h.com.br/finep-cooperamais-120-milhoes-empresas-cooperativas-agricultura-familiar-2027/",
+   "tipo": "fomento",
+   "segmentos": [
+    "cultura",
+    "agro"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup",
+    "osc",
+    "parceria"
+   ],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": "2027-04-30",
+   "valor": "R$ 120 milhões"
+  },
+  {
+   "id": "9810fb6c385a",
+   "titulo": "CNPq recebe até 03/03 inscrições para o 47º Prêmio José Reis de Divulgação Científica e Tecnológica",
+   "orgao": "gov.br",
+   "link": "https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/premios/copy_of_edital",
+   "resumo": "O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO - CNPq, no uso das atribuições que lhe são conferidas pelo Estatuto aprovado pelo Decreto nº 11.229, de 7 de outubro de 2022, torna pública a abertura das inscrições para o 47º Prêmio José Reis de Divul",
+   "adicionado_em": "2026-12-28",
+   "fonte": "noticia:gov.br",
+   "anuncio": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/premios/cnpq-abre-inscricoes-para-o-47o-premio-jose-reis-de-divulgacao-cientifica-e-tecnologica",
+   "tipo": "premio",
+   "segmentos": [
+    "ia",
+    "cultura",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup",
+    "osc",
+    "parceria"
+   ],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": "2027-03-03",
+   "valor": "R$ 20.000,00"
+  },
+  {
+   "id": "2a3a1798384d",
+   "titulo": "Novo edital do BNDES abre oportunidades de financiamento para projetos de patrimônio cultural",
+   "orgao": "benfei.to",
+   "link": "https://benfei.to/regulamentobndes2026",
+   "resumo": "Com até R$ 22,5 milhões em recursos, programa contempla iniciativas de valorização da memória, dos saberes tradicionais e das expressões culturais brasileiras; inscrições para a primeira etapa estão abertas até 10 de fevereiro de 2027",
+   "adicionado_em": "2026-12-28",
+   "fonte": "noticia:gov.br",
+   "anuncio": "https://www.gov.br/iphan/pt-br/assuntos/noticias/novo-edital-do-bndes-abre-oportunidades-de-financiamento-para-projetos-de-patrimonio-cultural",
+   "tipo": "fomento",
+   "segmentos": [
+    "cultura",
+    "cidades",
+    "financas",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup",
+    "osc",
+    "parceria"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "RJ"
+   ],
+   "prazo": "2027-02-10",
+   "valor": "R$ 22,5 milhões"
+  },
+  {
+   "id": "3b71861fbd30",
+   "titulo": "Sebrae Sergipe ALI: edital traz prazo até 10/01 e página indica 10/02; veja qual vale",
+   "orgao": "concepcaoconsultoria.com.br",
+   "link": "https://www.concepcaoconsultoria.com.br/Arquivos/Arquivo/122026/Edital%20Ali%20Educa%C3%A7%C3%A3o%20Empreendedora.pdf",
+   "resumo": "Edital do Sebrae Sergipe para Agente Local de Inovação indica inscrições até 10/01/2027, mas página de divulgação mostra 10/02; veja qual prazo considerar.",
+   "adicionado_em": "2026-12-28",
+   "fonte": "noticia:imprensa24h.com.br",
+   "anuncio": "https://imprensa24h.com.br/sebrae-sergipe-ali-edital-prazo-10-janeiro-10-fevereiro/",
+   "tipo": "poc",
+   "segmentos": [
+    "educacao",
+    "cultura",
+    "logistica",
+    "clima",
+    "financas",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "mei",
+    "startup"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "SE"
+   ],
+   "prazo": "2027-01-10",
+   "valor": "R$ 5 mil"
+  },
+  {
+   "id": "e0105c5c4116",
+   "titulo": "Canoas abre edital para escolher representantes do Conselho Gestor do Parque de Inovação",
+   "orgao": "canoas.rs.gov.br",
+   "link": "https://canoas.rs.gov.br/licitacoes/edital-no-324-2026-selecao-de-entidade-para-composicao-da-representacao-do-segmento-academico-no-conselho-gestor-do-parque-canoas-de-inovacao-jaime-lerner-pci/?utm_source=chatgpt.com",
+   "resumo": "OBJETO: Chamamento Público para seleção de 1 (uma) entidade da Sociedade Civil Organizada, sem fins lucrativos, para representar o respectivo segmento, mediante indicação de 1 (um) representante titular e 1 (um) suplente e de Instituição(ões) de Ensino e Pesquisa para composição ",
+   "adicionado_em": "2026-12-28",
+   "fonte": "noticia:jornaltimoneiro.com.br",
+   "anuncio": "https://jornaltimoneiro.com.br/index.php/2026/12/23/canoas-edital-representantes-conselho-gestor-parque-inovacao/",
+   "tipo": "fomento",
+   "segmentos": [
+    "educacao"
+   ],
+   "proponentes": [
+    "startup",
+    "osc"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "RS"
+   ],
+   "prazo": null,
+   "valor": ""
+  },
+  {
+   "id": "cf60c38cf682",
+   "titulo": "CNI e Sebrae Nacional recebem inscrições para duas chamadas do programa Deep Tech Indústria",
+   "orgao": "pesquisaparainovacao.fapesp.br",
+   "link": "https://pesquisaparainovacao.fapesp.br/cni_e_sebrae_nacional_recebem_inscricoes_para_duas_chamadas_do_programa_deep_tech_industria/4221",
+   "resumo": "A Confederação Nacional da Indústria (CNI) e o Sebrae Nacional recebem inscrições para duas chamadas abertas do programa Deep Tech Indústria. A iniciativa conta com o apoio da N7 Ventures e aproxima startups de base científica e tecnológica das demandas reais do setor produtivo b",
+   "adicionado_em": "2026-12-28",
+   "fonte": "noticia:pesquisaparainovacao.fapesp.br",
+   "anuncio": "https://pesquisaparainovacao.fapesp.br/cni_e_sebrae_nacional_recebem_inscricoes_para_duas_chamadas_do_programa_deep_tech_industria/4221",
+   "tipo": "poc",
+   "segmentos": [
+    "ia",
+    "iot",
+    "saude",
+    "clima",
+    "cidades",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup",
+    "parceria"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "SP"
+   ],
+   "prazo": "2027-01-13",
+   "valor": ""
+  },
+  {
+   "id": "e0905a145468",
+   "titulo": "Edital de R$ 2 milhões de Goiás para startups de IA tem um filtro que só aparece na 2ª fase",
+   "orgao": "s3.portalhom.akcit.inf.ufg.br",
+   "link": "https://s3.portalhom.akcit.inf.ufg.br/development/akcit/documents/document_f7d323e6-6422-4a8c-849d-679e3b527045/Edital_Epicentro_da_Inteligencia_LgmSJGl.pdf",
+   "resumo": "Startup de outro estado pode entrar? O que o edital da segunda ediÃ§Ã£o do Epicentro da IA prevÃª, quantas vagas existem e o que ainda falta confirmar.",
+   "adicionado_em": "2026-12-28",
+   "fonte": "noticia:tekimobile.com",
+   "anuncio": "https://tekimobile.com/noticia/epicentro-ia-goias-edital-startups/",
+   "tipo": "aceleracao",
+   "segmentos": [
+    "ia",
+    "educacao",
+    "logistica",
+    "agro",
+    "energia",
+    "social"
+   ],
+   "proponentes": [
+    "cpf",
+    "mei",
+    "startup",
+    "parceria"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "GO"
+   ],
+   "prazo": null,
+   "valor": "R$ 2 milhões"
+  },
+  {
+   "id": "479a7d9bd4f0",
+   "titulo": "Editais abertos para projetos de inovação em 2027 · Capitaai",
+   "orgao": "forms.gle",
+   "link": "https://forms.gle/mWAhmyoWdYg5eoTp7",
+   "resumo": "A FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DO RIO GRANDE DO SUL – FAPERGS torna pública a abertura do período de recebimento de indicações de pesquisadores para integrar seus COMITÊS de ASSESSORAMENTO. As indicações deverão ser realizadas de acordo com as disposições desta chamada",
+   "adicionado_em": "2026-12-28",
+   "fonte": "web:capitaai.com.br",
+   "anuncio": "https://capitaai.com.br/editais-abertos/tecnologia-e-inovacao",
+   "tipo": "fomento",
+   "segmentos": [],
+   "proponentes": [
+    "cpf"
+   ],
+   "abrangencia": "regional",
+   "ufs": [
+    "RS"
+   ],
+   "prazo": null,
+   "valor": ""
+  },
+  {
+   "id": "30ffa6275cd5",
+   "titulo": "PDF CHAMADA PÚBLICA MCTI/FINEP/FNDCT Pesquisa Aplicada em CENTROS TEMÁTICOS ...",
+   "orgao": "finep.gov.br",
+   "link": "https://www.finep.gov.br/apoio-institucional#premio-finep-de-inovacao",
+   "resumo": "Estimular a geração de novos conhecimentos, reconhecer esforços inovadores, conectar diversos atores do Sistema Nacional de C,T&I.",
+   "adicionado_em": "2026-12-28",
+   "fonte": "web:premio.finep.gov.br",
+   "anuncio": "https://premio.finep.gov.br/images/chamadas-publicas/2025/22_12_2025_Minuta_Edital.pdf",
+   "tipo": "aceleracao",
+   "segmentos": [
+    "cultura",
+    "financas"
+   ],
+   "proponentes": [
+    "cpf",
+    "startup",
+    "parceria"
+   ],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": "2027-06-30",
+   "valor": "R$ 52 mil"
+  },
+  {
+   "id": "d2c6c42d788c",
+   "titulo": "Edital Blockchain - sites.rj.sebrae.com.br",
+   "orgao": "sites.rj.sebrae.com.br",
+   "link": "https://sites.rj.sebrae.com.br/inscricao/startup-blockchain",
+   "resumo": "Por favor, envie um e-mail para suportesites@rj.sebrae.com.br , informando o código: 3776878023403360186 para uma avaliação técnica através da TI do Sebrae/RJ e posterior liberação do acesso, conforme essa análise.",
+   "adicionado_em": "2026-12-28",
+   "fonte": "web:sites.rj.sebrae.com.br",
+   "anuncio": "https://sites.rj.sebrae.com.br/inscricao/startup-blockchain",
+   "tipo": "fomento",
+   "segmentos": [],
+   "proponentes": [],
+   "abrangencia": "nacional",
+   "ufs": [],
+   "prazo": null,
+   "valor": ""
+  },
+  {
+   "id": "a97d924993ee",
+   "titulo": "ERASMUS-JMO-2027-CoE (ERASMUS-JMO-2027-HEI-TCH-RSCH-CoE)",
+   "orgao": "União Europeia",
+   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-JMO-2027-HEI-TCH-RSCH-CoE",
+   "anuncio": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-JMO-2027-HEI-TCH-RSCH-CoE",
+   "resumo": "",
+   "adicionado_em": "2026-12-28",
+   "fonte": "api:ue",
+   "tipo": "fomento",
+   "segmentos": [],
+   "proponentes": [],
+   "abrangencia": "internacional",
+   "ufs": [],
+   "prazo": "2027-02-03",
+   "valor": ""
+  },
+  {
+   "id": "a248378fa787",
+   "titulo": "ERASMUS-JMO-2027-MODULE (ERASMUS-JMO-2027-HEI-TCH-RSCH-MODULE)",
+   "orgao": "União Europeia",
+   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-JMO-2027-HEI-TCH-RSCH-MODULE",
+   "anuncio": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-JMO-2027-HEI-TCH-RSCH-MODULE",
+   "resumo": "",
+   "adicionado_em": "2026-12-28",
+   "fonte": "api:ue",
+   "tipo": "fomento",
+   "segmentos": [],
+   "proponentes": [],
+   "abrangencia": "internacional",
+   "ufs": [],
+   "prazo": "2027-02-03",
+   "valor": ""
+  },
+  {
+   "id": "547c5488a13f",
+   "titulo": "ERASMUS-JMO-2027-CHAIR (ERASMUS-JMO-2027-HEI-TCH-RSCH-CHAIR)",
+   "orgao": "União Europeia",
+   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-JMO-2027-HEI-TCH-RSCH-CHAIR",
+   "anuncio": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-JMO-2027-HEI-TCH-RSCH-CHAIR",
+   "resumo": "",
+   "adicionado_em": "2026-12-28",
+   "fonte": "api:ue",
+   "tipo": "fomento",
+   "segmentos": [],
+   "proponentes": [],
+   "abrangencia": "internacional",
+   "ufs": [],
+   "prazo": "2027-02-03",
+   "valor": ""
+  },
   {
    "id": "4ba441501aaa",
    "titulo": "Edital FAPERGS 08 2026   ARD ARC (.pdf 473,73 KBytes)",
@@ -2080,34 +2482,6 @@
     "SP"
    ],
    "prazo": "2026-11-03",
-   "valor": "R$ 500.000,00"
-  },
-  {
-   "id": "1177837530d9",
-   "titulo": "Chamada de Propostas para o Programa PIPE Jornada Tecnológica 1ª Rodada 2026 – Fase 1",
-   "orgao": "FAPESP PIPE",
-   "link": "https://fapesp.br/pipe/jornada-tecnologica-2026-fase-1",
-   "resumo": "Sumário: Lançamento da Chamada: 29/06/2026 Modalidade de Apoio: PIPE - Fase 1 Duração máxima: 12 meses Data limite para submissão da pré-proposta: 29/07/2026 Prazo para apresentação da proposta completa para propostas enquadradas: 28/09/2026 Anúncio dos projetos selecionados: A p",
-   "adicionado_em": "2026-11-16",
-   "fonte": "html:FAPESP PIPE",
-   "anuncio": "https://fapesp.br/pipe/jornada-tecnologica-2026-fase-1",
-   "tipo": "poc",
-   "segmentos": [
-    "logistica",
-    "agro",
-    "financas"
-   ],
-   "proponentes": [
-    "cpf",
-    "mei",
-    "startup",
-    "osc"
-   ],
-   "abrangencia": "regional",
-   "ufs": [
-    "SP"
-   ],
-   "prazo": "2026-09-28",
    "valor": "R$ 500.000,00"
   },
   {
